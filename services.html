@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="KCSCD Services - Newborn screening, comprehensive care, Hydroxyurea therapy, and research collaboration">
+    <title>Our Services | Kumasi Center for Sickle Cell Disease</title>
+
+    <!-- UIkit CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/uikit@3.21.5/dist/css/uikit.min.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="uk-navbar-container uk-navbar-sticky" uk-navbar uk-sticky>
+        <div class="uk-container">
+            <div class="uk-navbar-left">
+                <a class="uk-navbar-item uk-logo" href="index.html">
+                    <span class="logo-text">KCSCD</span>
+                </a>
+            </div>
+            <div class="uk-navbar-right">
+                <ul class="uk-navbar-nav uk-visible@m">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li class="uk-active"><a href="services.html">Services</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <a class="uk-navbar-toggle uk-hidden@m" uk-navbar-toggle-icon href="#offcanvas-nav" uk-toggle></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation -->
+    <div id="offcanvas-nav" uk-offcanvas="overlay: true">
+        <div class="uk-offcanvas-bar">
+            <button class="uk-offcanvas-close" type="button" uk-close></button>
+            <ul class="uk-nav uk-nav-default">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li class="uk-active"><a href="services.html">Services</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="uk-container">
+            <div class="uk-text-center" data-animate>
+                <h1 class="page-title">Our Services</h1>
+                <p class="page-subtitle">Comprehensive care for sickle cell disease patients</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Introduction -->
+    <section class="uk-section">
+        <div class="uk-container uk-container-small">
+            <div class="uk-text-center uk-margin-large-bottom" data-animate>
+                <p class="uk-text-lead">We provide a full range of services designed to support individuals and families affected by sickle cell disease, from early detection through lifelong comprehensive care.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Accordion -->
+    <section class="uk-section uk-section-large">
+        <div class="uk-container uk-container-small">
+
+            <ul uk-accordion="multiple: false; animation: true">
+
+                <!-- Early Detection / Newborn Screening -->
+                <li id="early-detection" class="uk-open" data-animate>
+                    <a class="uk-accordion-title service-accordion-title" href="#">
+                        <span class="accordion-icon" uk-icon="icon: search; ratio: 1.5"></span>
+                        <span class="accordion-text">Newborn Screening</span>
+                    </a>
+                    <div class="uk-accordion-content">
+                        <div class="service-detail-content">
+                            <p class="uk-text-lead">Early detection is critical for effective sickle cell disease management.</p>
+
+                            <p>Since 1993, we have operated the <strong>first public-health-based newborn screening project for Sickle Cell Disease in Africa</strong>. Our screening program identifies affected infants early, allowing for timely intervention and significantly improved outcomes.</p>
+
+                            <h4>What We Offer:</h4>
+                            <ul class="uk-list uk-list-bullet">
+                                <li>Comprehensive newborn screening for all infants</li>
+                                <li>Early identification of sickle cell disease</li>
+                                <li>Immediate enrollment into care programs</li>
+                                <li>Parent education and counseling</li>
+                                <li>Genetic counseling services</li>
+                            </ul>
+
+                            <p class="service-highlight">Early enrollment of newborns ensures the best possible health outcomes and quality of life.</p>
+                        </div>
+                    </div>
+                </li>
+
+                <!-- Comprehensive Care -->
+                <li id="comprehensive-care" data-animate>
+                    <a class="uk-accordion-title service-accordion-title" href="#">
+                        <span class="accordion-icon" uk-icon="icon: heart; ratio: 1.5"></span>
+                        <span class="accordion-text">Comprehensive Pediatric Care</span>
+                    </a>
+                    <div class="uk-accordion-content">
+                        <div class="service-detail-content">
+                            <p class="uk-text-lead">Our center predominantly provides pediatric services with a focus on holistic, supportive care.</p>
+
+                            <h4>Core Care Components:</h4>
+                            <ul class="uk-list uk-list-bullet">
+                                <li><strong>Twice-daily penicillin prophylaxis</strong> to prevent infections</li>
+                                <li><strong>Full infant immunization</strong> programs</li>
+                                <li><strong>Routine check-ups</strong> and clinical monitoring</li>
+                                <li><strong>Pain management</strong> and crisis intervention</li>
+                                <li><strong>Nutritional support</strong> and counseling</li>
+                                <li><strong>Family support</strong> and education programs</li>
+                            </ul>
+
+                            <h4>Ongoing Monitoring:</h4>
+                            <p>Regular follow-up appointments ensure continuous assessment of patient health, early detection of complications, and adjustment of treatment plans as needed.</p>
+
+                            <p class="service-highlight">Supportive clinical care provided by experienced medical professionals dedicated to improving patient outcomes.</p>
+                        </div>
+                    </div>
+                </li>
+
+                <!-- Hydroxyurea Therapy -->
+                <li data-animate>
+                    <a class="uk-accordion-title service-accordion-title" href="#">
+                        <span class="accordion-icon" uk-icon="icon: pull; ratio: 1.5"></span>
+                        <span class="accordion-text">Hydroxyurea Therapy</span>
+                    </a>
+                    <div class="uk-accordion-content">
+                        <div class="service-detail-content">
+                            <p class="uk-text-lead">Access to life-changing medication at no cost to patients.</p>
+
+                            <p>Through our <strong>partnerships with the government and Novartis</strong>, we provide free Hydroxyurea therapy to eligible patients. Hydroxyurea has been proven to reduce the frequency of painful crises, reduce the need for blood transfusions, and improve overall quality of life for patients with sickle cell disease.</p>
+
+                            <h4>Benefits of Hydroxyurea:</h4>
+                            <ul class="uk-list uk-list-bullet">
+                                <li>Reduces frequency and severity of pain crises</li>
+                                <li>Decreases need for hospitalizations</li>
+                                <li>Reduces complications from the disease</li>
+                                <li>Improves hemoglobin levels</li>
+                                <li>Enhances overall quality of life</li>
+                            </ul>
+
+                            <h4>Our Approach:</h4>
+                            <p>Patients receive careful evaluation to determine eligibility, regular monitoring during treatment, and ongoing support to ensure optimal therapeutic outcomes.</p>
+
+                            <p class="service-highlight">Free medication provided through collaborative partnerships for improved patient outcomes.</p>
+                        </div>
+                    </div>
+                </li>
+
+                <!-- Preventive Care -->
+                <li data-animate>
+                    <a class="uk-accordion-title service-accordion-title" href="#">
+                        <span class="accordion-icon" uk-icon="icon: bolt; ratio: 1.5"></span>
+                        <span class="accordion-text">Preventive Care</span>
+                    </a>
+                    <div class="uk-accordion-content">
+                        <div class="service-detail-content">
+                            <p class="uk-text-lead">Prevention is key to managing sickle cell disease effectively.</p>
+
+                            <p>Our preventive care program is designed to minimize complications and improve long-term health outcomes through proactive interventions.</p>
+
+                            <h4>Preventive Services Include:</h4>
+                            <ul class="uk-list uk-list-bullet">
+                                <li>Infection prevention through prophylactic antibiotics</li>
+                                <li>Comprehensive immunization schedules</li>
+                                <li>Patient and family education on trigger avoidance</li>
+                                <li>Regular health screenings and assessments</li>
+                                <li>Hydration and nutrition counseling</li>
+                                <li>Early intervention for complications</li>
+                            </ul>
+
+                            <p class="service-highlight">Proactive care to prevent complications and improve quality of life.</p>
+                        </div>
+                    </div>
+                </li>
+
+                <!-- Clinical Monitoring -->
+                <li data-animate>
+                    <a class="uk-accordion-title service-accordion-title" href="#">
+                        <span class="accordion-icon" uk-icon="icon: database; ratio: 1.5"></span>
+                        <span class="accordion-text">Clinical Monitoring & Electronic Health Records</span>
+                    </a>
+                    <div class="uk-accordion-content">
+                        <div class="service-detail-content">
+                            <p class="uk-text-lead">Modern health information systems for coordinated, effective care.</p>
+
+                            <p>We utilize an <strong>electronic patient record system</strong> to track patient health over time, coordinate care among providers, and ensure continuity of treatment.</p>
+
+                            <h4>System Benefits:</h4>
+                            <ul class="uk-list uk-list-bullet">
+                                <li>Comprehensive patient health histories</li>
+                                <li>Real-time access to medical records</li>
+                                <li>Improved care coordination</li>
+                                <li>Better tracking of treatment outcomes</li>
+                                <li>Enhanced quality of care</li>
+                                <li>Data-driven clinical decisions</li>
+                            </ul>
+
+                            <p class="service-highlight">Technology-enabled care for better patient outcomes and seamless coordination.</p>
+                        </div>
+                    </div>
+                </li>
+
+                <!-- Research Collaboration -->
+                <li id="research" data-animate>
+                    <a class="uk-accordion-title service-accordion-title" href="#">
+                        <span class="accordion-icon" uk-icon="icon: album; ratio: 1.5"></span>
+                        <span class="accordion-text">Research Collaboration</span>
+                    </a>
+                    <div class="uk-accordion-content">
+                        <div class="service-detail-content">
+                            <p class="uk-text-lead">Advancing knowledge and treatment through collaborative research initiatives.</p>
+
+                            <p>We actively participate in <strong>collaborative research initiatives both in Ghana and internationally</strong> to advance the understanding and treatment of sickle cell disease.</p>
+
+                            <h4>Research Focus Areas:</h4>
+                            <ul class="uk-list uk-list-bullet">
+                                <li>Clinical outcomes research</li>
+                                <li>Treatment efficacy studies</li>
+                                <li>Public health interventions</li>
+                                <li>Genetic and molecular research</li>
+                                <li>Quality of life assessments</li>
+                                <li>Healthcare delivery models</li>
+                            </ul>
+
+                            <p>Our research contributions help shape best practices in sickle cell disease care not only in Ghana but across Africa and globally.</p>
+
+                            <p class="service-highlight">Contributing to global knowledge through collaborative research excellence.</p>
+                        </div>
+                    </div>
+                </li>
+
+                <!-- Training & Advocacy -->
+                <li id="training-advocacy" data-animate>
+                    <a class="uk-accordion-title service-accordion-title" href="#">
+                        <span class="accordion-icon" uk-icon="icon: users; ratio: 1.5"></span>
+                        <span class="accordion-text">Community Education & Advocacy</span>
+                    </a>
+                    <div class="uk-accordion-content">
+                        <div class="service-detail-content">
+                            <p class="uk-text-lead">Empowering communities with knowledge to promote prevention and proactive care.</p>
+
+                            <p>Education and advocacy are essential components of our mission to improve outcomes for individuals with sickle cell disease.</p>
+
+                            <h4>Our Education Programs:</h4>
+                            <ul class="uk-list uk-list-bullet">
+                                <li>Patient and family education sessions</li>
+                                <li>Community awareness campaigns</li>
+                                <li>Healthcare provider training</li>
+                                <li>School-based education programs</li>
+                                <li>Public health advocacy</li>
+                                <li>Support group facilitation</li>
+                            </ul>
+
+                            <h4>Advocacy Efforts:</h4>
+                            <p>We advocate for improved policies, increased resources, and better access to care for individuals affected by sickle cell disease at local, national, and international levels.</p>
+
+                            <p class="service-highlight">Knowledge is power - empowering communities for better health outcomes.</p>
+                        </div>
+                    </div>
+                </li>
+
+            </ul>
+
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section uk-section">
+        <div class="uk-container">
+            <div class="cta-card uk-card uk-card-primary uk-card-body uk-text-center" data-animate>
+                <h2 class="uk-card-title">Ready to Get Started?</h2>
+                <p class="uk-text-lead">Contact us today to learn more about our services or to schedule an appointment</p>
+                <div class="uk-margin-medium-top">
+                    <a href="contact.html" class="uk-button uk-button-default uk-button-large cta-button">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="uk-section uk-section-secondary uk-padding-large">
+        <div class="uk-container">
+            <div class="uk-grid uk-grid-large" uk-grid>
+
+                <!-- About Column -->
+                <div class="uk-width-1-1 uk-width-1-3@m">
+                    <h3 class="footer-title">Kumasi Center for Sickle Cell Disease</h3>
+                    <p class="footer-tagline">Improving quality of life through advocacy, research, and comprehensive care.</p>
+                </div>
+
+                <!-- Quick Links Column -->
+                <div class="uk-width-1-2 uk-width-1-3@m">
+                    <h4 class="footer-subtitle">Quick Links</h4>
+                    <ul class="uk-list footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Column -->
+                <div class="uk-width-1-2 uk-width-1-3@m">
+                    <h4 class="footer-subtitle">Contact</h4>
+                    <ul class="uk-list footer-contact">
+                        <li><span uk-icon="icon: location"></span> Komfo Anokye Teaching Hospital, Kumasi, Ghana</li>
+                        <li><span uk-icon="icon: phone"></span> +233 3220 001769</li>
+                    </ul>
+                    <div class="footer-social uk-margin-medium-top">
+                        <a href="#" class="uk-icon-button uk-margin-small-right" uk-icon="x"></a>
+                        <a href="#" class="uk-icon-button uk-margin-small-right" uk-icon="youtube"></a>
+                        <a href="#" class="uk-icon-button" uk-icon="instagram"></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Copyright -->
+            <div class="uk-margin-large-top uk-text-center footer-copyright">
+                <p>&copy; 2025 Kumasi Center for Sickle Cell Disease. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- UIkit JS -->
+    <script src="https://cdn.jsdelivr.net/npm/uikit@3.21.5/dist/js/uikit.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/uikit@3.21.5/dist/js/uikit-icons.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/scripts.js"></script>
+
+</body>
+</html>

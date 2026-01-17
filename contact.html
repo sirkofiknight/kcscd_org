@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact KCSCD - Komfo Anokye Teaching Hospital, Kumasi, Ghana. Phone: +233 3220 001769">
+    <title>Contact Us | Kumasi Center for Sickle Cell Disease</title>
+
+    <!-- UIkit CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/uikit@3.21.5/dist/css/uikit.min.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="uk-navbar-container uk-navbar-sticky" uk-navbar uk-sticky>
+        <div class="uk-container">
+            <div class="uk-navbar-left">
+                <a class="uk-navbar-item uk-logo" href="index.html">
+                    <span class="logo-text">KCSCD</span>
+                </a>
+            </div>
+            <div class="uk-navbar-right">
+                <ul class="uk-navbar-nav uk-visible@m">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                    <li class="uk-active"><a href="contact.html">Contact</a></li>
+                </ul>
+                <a class="uk-navbar-toggle uk-hidden@m" uk-navbar-toggle-icon href="#offcanvas-nav" uk-toggle></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation -->
+    <div id="offcanvas-nav" uk-offcanvas="overlay: true">
+        <div class="uk-offcanvas-bar">
+            <button class="uk-offcanvas-close" type="button" uk-close></button>
+            <ul class="uk-nav uk-nav-default">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li class="uk-active"><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="uk-container">
+            <div class="uk-text-center" data-animate>
+                <h1 class="page-title">Contact Us</h1>
+                <p class="page-subtitle">We're here to help and answer your questions</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Information Section -->
+    <section class="uk-section">
+        <div class="uk-container">
+            <div class="uk-grid uk-grid-large uk-child-width-1-1 uk-child-width-1-3@m uk-text-center" uk-grid>
+
+                <div data-animate>
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">
+                            <span uk-icon="icon: location; ratio: 2.5"></span>
+                        </div>
+                        <h3 class="contact-info-title">Location</h3>
+                        <p class="contact-info-text">Komfo Anokye Teaching Hospital<br>Kumasi, Ghana</p>
+                    </div>
+                </div>
+
+                <div data-animate>
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">
+                            <span uk-icon="icon: phone; ratio: 2.5"></span>
+                        </div>
+                        <h3 class="contact-info-title">Phone</h3>
+                        <p class="contact-info-text"><a href="tel:+233322000176">+233 3220 001769</a></p>
+                    </div>
+                </div>
+
+                <div data-animate>
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">
+                            <span uk-icon="icon: clock; ratio: 2.5"></span>
+                        </div>
+                        <h3 class="contact-info-title">Hours</h3>
+                        <p class="contact-info-text">Monday - Friday<br>8:00 AM - 5:00 PM</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form and Map Section -->
+    <section class="uk-section uk-section-large">
+        <div class="uk-container">
+            <div class="uk-grid uk-grid-large" uk-grid>
+
+                <!-- Contact Form -->
+                <div class="uk-width-1-1 uk-width-1-2@m" data-animate>
+                    <div class="contact-form-container">
+                        <h2 class="section-title">Send Us a Message</h2>
+                        <p class="uk-margin-medium-bottom">Have a question or need assistance? Fill out the form below and we'll get back to you as soon as possible.</p>
+
+                        <form class="uk-form-stacked contact-form" id="contactForm">
+
+                            <div class="uk-margin">
+                                <label class="uk-form-label" for="form-name">Name</label>
+                                <div class="uk-form-controls">
+                                    <input class="uk-input" id="form-name" type="text" placeholder="Your full name" required>
+                                </div>
+                            </div>
+
+                            <div class="uk-margin">
+                                <label class="uk-form-label" for="form-email">Email</label>
+                                <div class="uk-form-controls">
+                                    <input class="uk-input" id="form-email" type="email" placeholder="your.email@example.com" required>
+                                </div>
+                            </div>
+
+                            <div class="uk-margin">
+                                <label class="uk-form-label" for="form-subject">Subject</label>
+                                <div class="uk-form-controls">
+                                    <input class="uk-input" id="form-subject" type="text" placeholder="Subject of your message" required>
+                                </div>
+                            </div>
+
+                            <div class="uk-margin">
+                                <label class="uk-form-label" for="form-message">Message</label>
+                                <div class="uk-form-controls">
+                                    <textarea class="uk-textarea" id="form-message" rows="6" placeholder="Your message..." required></textarea>
+                                </div>
+                            </div>
+
+                            <div class="uk-margin">
+                                <button class="uk-button uk-button-primary uk-button-large uk-width-1-1" type="submit">
+                                    Send Message <span uk-icon="icon: arrow-right"></span>
+                                </button>
+                            </div>
+
+                        </form>
+
+                        <div id="form-success" class="uk-alert-success uk-margin-top" uk-alert hidden>
+                            <p><span uk-icon="icon: check"></span> Thank you for your message! We'll be in touch soon.</p>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Map -->
+                <div class="uk-width-1-1 uk-width-1-2@m" data-animate>
+                    <div class="map-container">
+                        <h2 class="section-title">Find Us</h2>
+                        <p class="uk-margin-medium-bottom">Visit us at Komfo Anokye Teaching Hospital in Kumasi, Ghana</p>
+
+                        <!-- Map Placeholder -->
+                        <div class="map-placeholder">
+                            <div class="map-placeholder-content">
+                                <span uk-icon="icon: location; ratio: 5"></span>
+                                <h3 class="uk-margin-small-top">Komfo Anokye Teaching Hospital</h3>
+                                <p>Kumasi, Ghana</p>
+                                <a href="https://www.google.com/maps/search/Komfo+Anokye+Teaching+Hospital+Kumasi+Ghana" target="_blank" class="uk-button uk-button-default uk-margin-small-top">
+                                    Open in Google Maps <span uk-icon="icon: world"></span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Social Media -->
+                        <div class="contact-social uk-margin-large-top">
+                            <h3 class="uk-h4">Connect With Us</h3>
+                            <div class="social-buttons uk-margin-top">
+                                <a href="#" class="uk-icon-button uk-margin-small-right" uk-icon="x" uk-tooltip="title: Follow us on X"></a>
+                                <a href="#" class="uk-icon-button uk-margin-small-right" uk-icon="youtube" uk-tooltip="title: Subscribe on YouTube"></a>
+                                <a href="#" class="uk-icon-button" uk-icon="instagram" uk-tooltip="title: Follow us on Instagram"></a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="uk-section uk-section-muted">
+        <div class="uk-container uk-container-small">
+            <div class="uk-text-center uk-margin-large-bottom" data-animate>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Quick answers to common questions</p>
+            </div>
+
+            <ul uk-accordion="multiple: false">
+
+                <li data-animate>
+                    <a class="uk-accordion-title" href="#">How do I schedule an appointment?</a>
+                    <div class="uk-accordion-content">
+                        <p>You can schedule an appointment by calling us at <strong>+233 3220 001769</strong> during our operating hours (Monday - Friday, 8:00 AM - 5:00 PM). Our staff will help you arrange a convenient time for your visit.</p>
+                    </div>
+                </li>
+
+                <li data-animate>
+                    <a class="uk-accordion-title" href="#">Is newborn screening available?</a>
+                    <div class="uk-accordion-content">
+                        <p>Yes! We offer comprehensive newborn screening for sickle cell disease. As the first public-health-based newborn screening project in Africa, we have been providing this service since 1993. Contact us to learn more about our screening programs.</p>
+                    </div>
+                </li>
+
+                <li data-animate>
+                    <a class="uk-accordion-title" href="#">Do you provide free medication?</a>
+                    <div class="uk-accordion-content">
+                        <p>Yes, through our partnerships with the government and Novartis, we provide free Hydroxyurea therapy to eligible patients. Our healthcare team will assess eligibility and guide you through the enrollment process.</p>
+                    </div>
+                </li>
+
+                <li data-animate>
+                    <a class="uk-accordion-title" href="#">What should I bring to my first appointment?</a>
+                    <div class="uk-accordion-content">
+                        <p>Please bring any previous medical records, test results, a list of current medications, and your identification. If you're bringing a child, bring their immunization records as well.</p>
+                    </div>
+                </li>
+
+            </ul>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="uk-section uk-section-secondary uk-padding-large">
+        <div class="uk-container">
+            <div class="uk-grid uk-grid-large" uk-grid>
+
+                <!-- About Column -->
+                <div class="uk-width-1-1 uk-width-1-3@m">
+                    <h3 class="footer-title">Kumasi Center for Sickle Cell Disease</h3>
+                    <p class="footer-tagline">Improving quality of life through advocacy, research, and comprehensive care.</p>
+                </div>
+
+                <!-- Quick Links Column -->
+                <div class="uk-width-1-2 uk-width-1-3@m">
+                    <h4 class="footer-subtitle">Quick Links</h4>
+                    <ul class="uk-list footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Column -->
+                <div class="uk-width-1-2 uk-width-1-3@m">
+                    <h4 class="footer-subtitle">Contact</h4>
+                    <ul class="uk-list footer-contact">
+                        <li><span uk-icon="icon: location"></span> Komfo Anokye Teaching Hospital, Kumasi, Ghana</li>
+                        <li><span uk-icon="icon: phone"></span> +233 3220 001769</li>
+                    </ul>
+                    <div class="footer-social uk-margin-medium-top">
+                        <a href="#" class="uk-icon-button uk-margin-small-right" uk-icon="x"></a>
+                        <a href="#" class="uk-icon-button uk-margin-small-right" uk-icon="youtube"></a>
+                        <a href="#" class="uk-icon-button" uk-icon="instagram"></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Copyright -->
+            <div class="uk-margin-large-top uk-text-center footer-copyright">
+                <p>&copy; 2025 Kumasi Center for Sickle Cell Disease. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- UIkit JS -->
+    <script src="https://cdn.jsdelivr.net/npm/uikit@3.21.5/dist/js/uikit.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/uikit@3.21.5/dist/js/uikit-icons.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/scripts.js"></script>
+
+</body>
+</html>

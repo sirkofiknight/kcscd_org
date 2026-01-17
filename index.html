@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kumasi Center for Sickle Cell Disease - Dedicated to providing comprehensive care and support for individuals and families affected by Sickle Cell Disease">
+    <title>Kumasi Center for Sickle Cell Disease | KCSCD</title>
+
+    <!-- UIkit CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/uikit@3.21.5/dist/css/uikit.min.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="uk-navbar-container uk-navbar-sticky" uk-navbar uk-sticky>
+        <div class="uk-container">
+            <div class="uk-navbar-left">
+                <a class="uk-navbar-item uk-logo" href="index.html">
+                    <span class="logo-text">KCSCD</span>
+                </a>
+            </div>
+            <div class="uk-navbar-right">
+                <ul class="uk-navbar-nav uk-visible@m">
+                    <li class="uk-active"><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <a class="uk-navbar-toggle uk-hidden@m" uk-navbar-toggle-icon href="#offcanvas-nav" uk-toggle></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation -->
+    <div id="offcanvas-nav" uk-offcanvas="overlay: true">
+        <div class="uk-offcanvas-bar">
+            <button class="uk-offcanvas-close" type="button" uk-close></button>
+            <ul class="uk-nav uk-nav-default">
+                <li class="uk-active"><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-background"></div>
+        <div class="uk-container">
+            <div class="uk-width-1-1 uk-text-center hero-content" data-animate>
+                <h1 class="hero-title uk-margin-remove">Kumasi Center for Sickle Cell Disease</h1>
+                <p class="hero-subtitle uk-margin-medium-top">
+                    Dedicated to providing comprehensive care and support for individuals and families affected by Sickle Cell Disease, improving quality of life through advocacy, research, and implementation services.
+                </p>
+                <div class="hero-cta uk-margin-large-top">
+                    <a href="services.html" class="uk-button uk-button-primary uk-button-large uk-margin-small-right cta-button">Our Services</a>
+                    <a href="contact.html" class="uk-button uk-button-default uk-button-large cta-button">Get Support</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <span uk-icon="icon: chevron-down; ratio: 2"></span>
+        </div>
+    </section>
+
+    <!-- Services Overview Section -->
+    <section class="services-overview uk-section uk-section-large">
+        <div class="uk-container">
+            <div class="uk-text-center uk-margin-large-bottom" data-animate>
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">Comprehensive care for sickle cell disease patients</p>
+            </div>
+
+            <div class="uk-grid uk-grid-medium uk-child-width-1-2@s uk-child-width-1-4@m" uk-grid>
+
+                <!-- Service Card 1: Early Detection -->
+                <div data-animate>
+                    <div class="service-card uk-card uk-card-default uk-card-body">
+                        <div class="service-icon">
+                            <span uk-icon="icon: search; ratio: 2.5"></span>
+                        </div>
+                        <h3 class="uk-card-title">Early Detection</h3>
+                        <p>Newborn screening for early identification of sickle cell disease.</p>
+                        <a href="services.html#early-detection" class="service-link">Learn more <span uk-icon="icon: arrow-right; ratio: 0.8"></span></a>
+                    </div>
+                </div>
+
+                <!-- Service Card 2: Comprehensive Care -->
+                <div data-animate>
+                    <div class="service-card uk-card uk-card-default uk-card-body">
+                        <div class="service-icon">
+                            <span uk-icon="icon: heart; ratio: 2.5"></span>
+                        </div>
+                        <h3 class="uk-card-title">Comprehensive Care</h3>
+                        <p>Routine check-ups and Hydroxyurea therapy for improved outcomes.</p>
+                        <a href="services.html#comprehensive-care" class="service-link">Learn more <span uk-icon="icon: arrow-right; ratio: 0.8"></span></a>
+                    </div>
+                </div>
+
+                <!-- Service Card 3: Research -->
+                <div data-animate>
+                    <div class="service-card uk-card uk-card-default uk-card-body">
+                        <div class="service-icon">
+                            <span uk-icon="icon: album; ratio: 2.5"></span>
+                        </div>
+                        <h3 class="uk-card-title">Research</h3>
+                        <p>Advancing knowledge and treatment through collaborative research initiatives in Ghana and internationally.</p>
+                        <a href="services.html#research" class="service-link">Learn more <span uk-icon="icon: arrow-right; ratio: 0.8"></span></a>
+                    </div>
+                </div>
+
+                <!-- Service Card 4: Training & Advocacy -->
+                <div data-animate>
+                    <div class="service-card uk-card uk-card-default uk-card-body">
+                        <div class="service-icon">
+                            <span uk-icon="icon: users; ratio: 2.5"></span>
+                        </div>
+                        <h3 class="uk-card-title">Training & Advocacy</h3>
+                        <p>Empowering communities with knowledge to promote prevention and proactive care.</p>
+                        <a href="services.html#training-advocacy" class="service-link">Learn more <span uk-icon="icon: arrow-right; ratio: 0.8"></span></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section uk-section uk-section-muted">
+        <div class="uk-container">
+            <div class="uk-grid uk-grid-medium uk-child-width-1-2@s uk-child-width-1-4@m uk-text-center" uk-grid>
+
+                <div data-animate>
+                    <div class="stat-item">
+                        <div class="stat-number">1992</div>
+                        <div class="stat-label">Inaugurated</div>
+                    </div>
+                </div>
+
+                <div data-animate>
+                    <div class="stat-item">
+                        <div class="stat-number">1993</div>
+                        <div class="stat-label">First Newborn Screening in Africa</div>
+                    </div>
+                </div>
+
+                <div data-animate>
+                    <div class="stat-item">
+                        <div class="stat-number">30+</div>
+                        <div class="stat-label">Years of Excellence</div>
+                    </div>
+                </div>
+
+                <div data-animate>
+                    <div class="stat-item">
+                        <div class="stat-number">24/7</div>
+                        <div class="stat-label">Dedicated Care</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta-section uk-section uk-section-large">
+        <div class="uk-container">
+            <div class="cta-card uk-card uk-card-primary uk-card-body uk-text-center" data-animate>
+                <h2 class="uk-card-title">Need Support or Information?</h2>
+                <p class="uk-text-lead">We're here to help you navigate sickle cell disease care</p>
+                <div class="uk-margin-medium-top">
+                    <a href="contact.html" class="uk-button uk-button-default uk-button-large cta-button">Contact Us Today</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="uk-section uk-section-secondary uk-padding-large">
+        <div class="uk-container">
+            <div class="uk-grid uk-grid-large" uk-grid>
+
+                <!-- About Column -->
+                <div class="uk-width-1-1 uk-width-1-3@m">
+                    <h3 class="footer-title">Kumasi Center for Sickle Cell Disease</h3>
+                    <p class="footer-tagline">Improving quality of life through advocacy, research, and comprehensive care.</p>
+                </div>
+
+                <!-- Quick Links Column -->
+                <div class="uk-width-1-2 uk-width-1-3@m">
+                    <h4 class="footer-subtitle">Quick Links</h4>
+                    <ul class="uk-list footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Column -->
+                <div class="uk-width-1-2 uk-width-1-3@m">
+                    <h4 class="footer-subtitle">Contact</h4>
+                    <ul class="uk-list footer-contact">
+                        <li><span uk-icon="icon: location"></span> Komfo Anokye Teaching Hospital, Kumasi, Ghana</li>
+                        <li><span uk-icon="icon: phone"></span> +233 3220 001769</li>
+                    </ul>
+                    <div class="footer-social uk-margin-medium-top">
+                        <a href="#" class="uk-icon-button uk-margin-small-right" uk-icon="x"></a>
+                        <a href="#" class="uk-icon-button uk-margin-small-right" uk-icon="youtube"></a>
+                        <a href="#" class="uk-icon-button" uk-icon="instagram"></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Copyright -->
+            <div class="uk-margin-large-top uk-text-center footer-copyright">
+                <p>&copy; 2025 Kumasi Center for Sickle Cell Disease. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- UIkit JS -->
+    <script src="https://cdn.jsdelivr.net/npm/uikit@3.21.5/dist/js/uikit.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/uikit@3.21.5/dist/js/uikit-icons.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/scripts.js"></script>
+
+</body>
+</html>
